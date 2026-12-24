@@ -5,4 +5,4 @@ compatibility_date = "2026-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "tring-ivr-catalog"
-database_id = "REPLACE_AFTER_WRANGLER_D1_CREATE"
+database_id = "3e6111b6-1b37-4aae-8f8c-0cbd5f00cbf9"

@@ -1,0 +1,582 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-24",
+  "helplines": {
+    "18001080": {
+      "name": "ICICI Bank",
+      "category": "Bank",
+      "aliases": ["18601207777"],
+      "confidence": 0.85,
+      "votes": 5,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "English", "a": "sub"},
+          {"d": "2", "l": "Hindi", "a": "sub"}
+        ],
+        "1": [
+          {"d": "1", "l": "Bank account", "a": "sub"},
+          {"d": "2", "l": "Credit card", "a": "sub"},
+          {"d": "3", "l": "Loans & Demat", "a": "sub"},
+          {"d": "*", "l": "Application status", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ],
+        "11": [
+          {"d": "1", "l": "Balance & statement", "a": "sub"},
+          {"d": "2", "l": "Debit card & PIN", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"},
+          {"d": "*", "l": "Previous menu", "a": "back"},
+          {"d": "#", "l": "Repeat menu", "a": "repeat"}
+        ],
+        "12": [
+          {"d": "1", "l": "Card balance & due", "a": "sub"},
+          {"d": "2", "l": "Block or replace card", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"},
+          {"d": "*", "l": "Previous menu", "a": "back"}
+        ]
+      }
+    },
+    "18001600": {
+      "name": "HDFC Bank",
+      "category": "Bank",
+      "aliases": ["18002600", "18002026161", "18602676161"],
+      "confidence": 0.78,
+      "votes": 4,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "English", "a": "sub"},
+          {"d": "2", "l": "Hindi", "a": "sub"}
+        ],
+        "1": [
+          {"d": "1", "l": "Bank account & debit", "a": "sub"},
+          {"d": "2", "l": "Credit card", "a": "sub"},
+          {"d": "3", "l": "Loans", "a": "sub"},
+          {"d": "4", "l": "NetBanking & UPI", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ],
+        "11": [
+          {"d": "1", "l": "Account balance", "a": "sub"},
+          {"d": "2", "l": "Block debit card", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"},
+          {"d": "*", "l": "Previous menu", "a": "back"},
+          {"d": "8", "l": "Main menu", "a": "main"}
+        ],
+        "12": [
+          {"d": "1", "l": "Card summary & bill", "a": "sub"},
+          {"d": "2", "l": "Block or report fraud", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"},
+          {"d": "*", "l": "Previous menu", "a": "back"}
+        ]
+      }
+    },
+    "18001234": {
+      "name": "SBI",
+      "category": "Bank",
+      "aliases": ["18002100", "1800112211", "18004253800"],
+      "confidence": 0.80,
+      "votes": 4,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Hindi", "a": "sub"},
+          {"d": "2", "l": "English", "a": "sub"}
+        ],
+        "2": [
+          {"d": "1", "l": "Account balance & info", "a": "sub"},
+          {"d": "2", "l": "ATM & debit card", "a": "sub"},
+          {"d": "3", "l": "YONO & NetBanking", "a": "sub"},
+          {"d": "4", "l": "Loans & deposits", "a": "sub"},
+          {"d": "0", "l": "Block ATM card", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ],
+        "22": [
+          {"d": "1", "l": "Block card", "a": "sub"},
+          {"d": "2", "l": "Generate ATM PIN", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"},
+          {"d": "*", "l": "Previous menu", "a": "back"},
+          {"d": "#", "l": "Repeat menu", "a": "repeat"}
+        ]
+      }
+    },
+    "18001801290": {
+      "name": "SBI Card",
+      "category": "Bank",
+      "aliases": ["18601801290"],
+      "confidence": 0.74,
+      "votes": 3,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "English", "a": "sub"},
+          {"d": "2", "l": "Hindi", "a": "sub"}
+        ],
+        "1": [
+          {"d": "1", "l": "Card balance & payment", "a": "sub"},
+          {"d": "2", "l": "Block lost card", "a": "sub"},
+          {"d": "3", "l": "PIN & card activation", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ]
+      }
+    },
+    "18604195555": {
+      "name": "Axis Bank",
+      "category": "Bank",
+      "aliases": ["18605005555", "18001035577"],
+      "confidence": 0.74,
+      "votes": 3,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "English", "a": "sub"},
+          {"d": "2", "l": "Hindi", "a": "sub"}
+        ],
+        "1": [
+          {"d": "1", "l": "Bank account", "a": "sub"},
+          {"d": "2", "l": "Credit card", "a": "sub"},
+          {"d": "3", "l": "Loans & FASTag", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ]
+      }
+    },
+    "18602662666": {
+      "name": "Kotak Mahindra Bank",
+      "category": "Bank",
+      "aliases": ["18002662666"],
+      "confidence": 0.74,
+      "votes": 3,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "English", "a": "sub"},
+          {"d": "2", "l": "Hindi", "a": "sub"}
+        ],
+        "1": [
+          {"d": "1", "l": "Banking & 811", "a": "sub"},
+          {"d": "2", "l": "Credit card", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ]
+      }
+    },
+    "180010888": {
+      "name": "IDFC FIRST Bank",
+      "category": "Bank",
+      "confidence": 0.72,
+      "votes": 2,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "English", "a": "sub"},
+          {"d": "2", "l": "Hindi", "a": "sub"}
+        ],
+        "1": [
+          {"d": "1", "l": "Savings & debit card", "a": "sub"},
+          {"d": "2", "l": "Credit card", "a": "sub"},
+          {"d": "3", "l": "Loans & FASTag", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ]
+      }
+    },
+    "18001200": {
+      "name": "Yes Bank",
+      "category": "Bank",
+      "confidence": 0.70,
+      "votes": 2,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "English", "a": "sub"},
+          {"d": "2", "l": "Hindi", "a": "sub"}
+        ]
+      }
+    },
+    "18602677777": {
+      "name": "IndusInd Bank",
+      "category": "Bank",
+      "confidence": 0.70,
+      "votes": 2,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "English", "a": "sub"},
+          {"d": "2", "l": "Hindi", "a": "sub"}
+        ]
+      }
+    },
+    "18005700": {
+      "name": "Bank of Baroda",
+      "category": "Bank",
+      "confidence": 0.70,
+      "votes": 2,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Hindi", "a": "sub"},
+          {"d": "2", "l": "English", "a": "sub"}
+        ]
+      }
+    },
+    "18001800": {
+      "name": "Punjab National Bank",
+      "category": "Bank",
+      "aliases": ["18002021"],
+      "confidence": 0.70,
+      "votes": 2,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Hindi", "a": "sub"},
+          {"d": "2", "l": "English", "a": "sub"}
+        ]
+      }
+    },
+    "18001030": {
+      "name": "Canara Bank",
+      "category": "Bank",
+      "confidence": 0.70,
+      "votes": 2,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Hindi", "a": "sub"},
+          {"d": "2", "l": "English", "a": "sub"}
+        ]
+      }
+    },
+    "1800222244": {
+      "name": "Union Bank of India",
+      "category": "Bank",
+      "aliases": ["18002082244"],
+      "confidence": 0.70,
+      "votes": 2,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Hindi", "a": "sub"},
+          {"d": "2", "l": "English", "a": "sub"}
+        ]
+      }
+    },
+    "198": {
+      "name": "Telecom Complaint Helpline",
+      "category": "Telecom",
+      "confidence": 0.86,
+      "votes": 5,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Mobile & network", "a": "sub"},
+          {"d": "2", "l": "Broadband & fiber", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ],
+        "1": [
+          {"d": "1", "l": "Internet & data issue", "a": "sub"},
+          {"d": "2", "l": "Call & SMS issue", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"},
+          {"d": "*", "l": "Previous menu", "a": "back"},
+          {"d": "#", "l": "Repeat menu", "a": "repeat"}
+        ]
+      }
+    },
+    "199": {
+      "name": "Jio / Vi Customer Care",
+      "category": "Telecom",
+      "aliases": ["18008899999"],
+      "confidence": 0.80,
+      "votes": 4,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Plan & balance", "a": "sub"},
+          {"d": "2", "l": "Recharge & vouchers", "a": "sub"},
+          {"d": "3", "l": "Data & roaming", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ],
+        "1": [
+          {"d": "1", "l": "Active plan details", "a": "sub"},
+          {"d": "2", "l": "Data balance", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"},
+          {"d": "*", "l": "Previous menu", "a": "back"},
+          {"d": "8", "l": "Main menu", "a": "main"}
+        ]
+      }
+    },
+    "121": {
+      "name": "Airtel Customer Care",
+      "category": "Telecom",
+      "aliases": ["18001034444"],
+      "confidence": 0.80,
+      "votes": 4,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Mobile prepaid / postpaid", "a": "sub"},
+          {"d": "2", "l": "Airtel Fiber & Wi-Fi", "a": "sub"},
+          {"d": "3", "l": "Airtel DTH", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ],
+        "1": [
+          {"d": "1", "l": "Balance & validity", "a": "sub"},
+          {"d": "2", "l": "Network & internet", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"},
+          {"d": "*", "l": "Previous menu", "a": "back"},
+          {"d": "#", "l": "Repeat menu", "a": "repeat"}
+        ]
+      }
+    },
+    "1503": {
+      "name": "BSNL Customer Care",
+      "category": "Telecom",
+      "aliases": ["18001801503", "1500"],
+      "confidence": 0.75,
+      "votes": 2,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Hindi", "a": "sub"},
+          {"d": "2", "l": "English", "a": "sub"}
+        ],
+        "2": [
+          {"d": "1", "l": "Prepaid & balance", "a": "sub"},
+          {"d": "2", "l": "Broadband & FTTH", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ]
+      }
+    },
+    "139": {
+      "name": "IRCTC RailMadad",
+      "category": "Travel",
+      "aliases": ["14646"],
+      "confidence": 0.90,
+      "votes": 6,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Hindi", "a": "sub"},
+          {"d": "2", "l": "English", "a": "sub"}
+        ],
+        "2": [
+          {"d": "1", "l": "Security & medical help", "a": "agent"},
+          {"d": "2", "l": "Enquiry (PNR / train)", "a": "sub"},
+          {"d": "3", "l": "Catering complaint", "a": "sub"},
+          {"d": "4", "l": "General complaint", "a": "sub"},
+          {"d": "5", "l": "Vigilance & corruption", "a": "sub"},
+          {"d": "6", "l": "Parcel & freight", "a": "sub"},
+          {"d": "*", "l": "Talk to agent", "a": "agent"}
+        ],
+        "22": [
+          {"d": "1", "l": "PNR status", "a": "sub"},
+          {"d": "2", "l": "Train arrival / departure", "a": "sub"},
+          {"d": "3", "l": "Seat availability", "a": "sub"},
+          {"d": "4", "l": "Fare enquiry", "a": "sub"},
+          {"d": "*", "l": "Previous menu", "a": "back"}
+        ]
+      }
+    },
+    "1246173838": {
+      "name": "IndiGo Airlines",
+      "category": "Travel",
+      "aliases": ["1244973838"],
+      "confidence": 0.78,
+      "votes": 3,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "English", "a": "sub"},
+          {"d": "2", "l": "Hindi", "a": "sub"}
+        ],
+        "1": [
+          {"d": "1", "l": "Flight status & PNR", "a": "sub"},
+          {"d": "2", "l": "Change or cancel booking", "a": "sub"},
+          {"d": "3", "l": "Baggage & check-in", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ]
+      }
+    },
+    "18602331407": {
+      "name": "Air India",
+      "category": "Travel",
+      "aliases": ["1242641407"],
+      "confidence": 0.76,
+      "votes": 3,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "English", "a": "sub"},
+          {"d": "2", "l": "Hindi", "a": "sub"}
+        ],
+        "1": [
+          {"d": "1", "l": "Existing booking", "a": "sub"},
+          {"d": "2", "l": "New booking", "a": "sub"},
+          {"d": "3", "l": "Baggage & refund", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ]
+      }
+    },
+    "1947": {
+      "name": "UIDAI Aadhaar Helpline",
+      "category": "Government",
+      "confidence": 0.90,
+      "votes": 5,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Hindi", "a": "sub"},
+          {"d": "2", "l": "English", "a": "sub"}
+        ],
+        "2": [
+          {"d": "1", "l": "Enrolment & update status", "a": "sub"},
+          {"d": "2", "l": "PVC card status", "a": "sub"},
+          {"d": "3", "l": "Complaint status", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ]
+      }
+    },
+    "1930": {
+      "name": "National Cyber Crime Helpline",
+      "category": "Government",
+      "confidence": 0.92,
+      "votes": 5,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Report financial fraud", "a": "agent"},
+          {"d": "2", "l": "Check complaint status", "a": "sub"}
+        ]
+      }
+    },
+    "1906": {
+      "name": "LPG Gas Leak Emergency",
+      "category": "Utility",
+      "confidence": 0.92,
+      "votes": 5,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Report gas leak", "a": "agent"}
+        ]
+      }
+    },
+    "18002333555": {
+      "name": "LPG Helpline (Indane / HP / Bharat)",
+      "category": "Utility",
+      "confidence": 0.78,
+      "votes": 3,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Hindi", "a": "sub"},
+          {"d": "2", "l": "English", "a": "sub"}
+        ],
+        "2": [
+          {"d": "1", "l": "Indane Gas", "a": "sub"},
+          {"d": "2", "l": "HP Gas", "a": "sub"},
+          {"d": "3", "l": "Bharatgas", "a": "sub"}
+        ]
+      }
+    },
+    "1800118005": {
+      "name": "EPFO Helpline",
+      "category": "Government",
+      "confidence": 0.76,
+      "votes": 2,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Hindi", "a": "sub"},
+          {"d": "2", "l": "English", "a": "sub"}
+        ]
+      }
+    },
+    "18001030025": {
+      "name": "Income Tax India",
+      "category": "Government",
+      "aliases": ["18004190025"],
+      "confidence": 0.76,
+      "votes": 2,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "English", "a": "sub"},
+          {"d": "2", "l": "Hindi", "a": "sub"}
+        ],
+        "1": [
+          {"d": "1", "l": "ITR filing & refund", "a": "sub"},
+          {"d": "2", "l": "PAN & Aadhaar link", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ]
+      }
+    },
+    "1915": {
+      "name": "National Consumer Helpline",
+      "category": "Government",
+      "aliases": ["1800114000"],
+      "confidence": 0.80,
+      "votes": 3,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Hindi", "a": "sub"},
+          {"d": "2", "l": "English", "a": "sub"}
+        ]
+      }
+    },
+    "1033": {
+      "name": "NHAI Highway & FASTag Helpline",
+      "category": "Travel",
+      "confidence": 0.85,
+      "votes": 3,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Highway emergency", "a": "agent"},
+          {"d": "2", "l": "FASTag support", "a": "sub"}
+        ]
+      }
+    },
+    "2268276827": {
+      "name": "LIC of India",
+      "category": "Insurance",
+      "confidence": 0.74,
+      "votes": 2,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "Hindi", "a": "sub"},
+          {"d": "2", "l": "English", "a": "sub"}
+        ],
+        "2": [
+          {"d": "1", "l": "Policy status", "a": "sub"},
+          {"d": "2", "l": "Premium & loan", "a": "sub"},
+          {"d": "9", "l": "Talk to agent", "a": "agent"}
+        ]
+      }
+    },
+    "180030009009": {
+      "name": "Amazon India",
+      "category": "Shopping",
+      "confidence": 0.74,
+      "votes": 2,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "English", "a": "sub"},
+          {"d": "2", "l": "Hindi", "a": "sub"}
+        ]
+      }
+    },
+    "4445614700": {
+      "name": "Flipkart Support",
+      "category": "Shopping",
+      "confidence": 0.74,
+      "votes": 2,
+      "updatedAt": "2026-12-24",
+      "paths": {
+        "": [
+          {"d": "1", "l": "English", "a": "sub"},
+          {"d": "2", "l": "Hindi", "a": "sub"}
+        ]
+      }
+    }
+  }
+}

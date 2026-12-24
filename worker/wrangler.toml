@@ -1,0 +1,8 @@
+name = "tring-ivr-catalog"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tring-ivr-catalog"
+database_id = "REPLACE_AFTER_WRANGLER_D1_CREATE"
